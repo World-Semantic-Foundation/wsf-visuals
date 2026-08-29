@@ -1,4 +1,4 @@
-# WSF Visuals — Visual Semantic Assets
+# WSF Visuals : Visual Semantic Assets
 
 > **Reproducible visual semantic assets for understanding, communication, and documentation.**
 
@@ -112,7 +112,7 @@ Per CR-WSF-17 Rev.1 §14:
 - D2 (text-based)
 
 **Export formats** (for documentation):
-- SVG (preferred — scalable, version-controllable)
+- SVG (preferred : scalable, version-controllable)
 - PNG (for embedded documentation)
 - PDF (for printable documentation)
 
@@ -150,7 +150,7 @@ Per CR-WSF-17 Rev.1 §14, this repository provides:
 
 ## Status
 
-This repository is being established per CR-WSF-17 Rev.1. Initial visual assets will be authored under subsequent ADRs (ADR-WSF-26 — WSF Visualization Architecture).
+This repository is being established per CR-WSF-17 Rev.1. Initial visual assets will be authored under subsequent ADRs (ADR-WSF-26 ; WSF Visualization Architecture).
 
 **No visual assets have been authored yet.**
 
@@ -158,10 +158,10 @@ This repository is being established per CR-WSF-17 Rev.1. Initial visual assets 
 
 ## Related Repositories
 
-- [wsf/](../wsf/) — Canonical semantic assets
-- [wsf-governance/](../wsf-governance/) — ADRs, CRs
-- [wsf-examples/](../wsf-examples/) — Reference applications with diagrams
-- [wsf-docs/](../wsf-docs/) — Conceptual documentation
+- [wsf/](../wsf/) : Canonical semantic assets
+- [wsf-governance/](../wsf-governance/) : ADRs, CRs
+- [wsf-examples/](../wsf-examples/) : Reference applications with diagrams
+- [wsf-docs/](../wsf-docs/) : Conceptual documentation
 
 ---
 
